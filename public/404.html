@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>404 - Página não encontrada</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            background: #23262b url('bg404.jpg') center center/cover no-repeat;
+            /* Troque 'bg404.jpg' pelo nome do arquivo de fundo, se desejar usar uma imagem real */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Segoe UI', Arial, sans-serif;
+        }
+        .overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(30, 32, 36, 0.85);
+            z-index: 1;
+        }
+        .container {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            color: #e0e0e0;
+            width: 100%;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .title-404 {
+            font-size: 7rem;
+            font-weight: bold;
+            letter-spacing: 8px;
+            color: #cfd2d6;
+            text-shadow: 0 6px 24px #000, 0 1px 0 #fff;
+            margin-bottom: 0.2em;
+        }
+        .subtitle {
+            font-size: 2rem;
+            letter-spacing: 3px;
+            color: #b0b3b8;
+            margin-bottom: 1em;
+            font-weight: 400;
+        }
+        .desc {
+            font-size: 1.1rem;
+            color: #bdbdbd;
+            margin-bottom: 2.5em;
+        }
+        .btn-home {
+            padding: 14px 38px;
+            background: linear-gradient(90deg, #444 0%, #222 100%);
+            color: #fff;
+            border: none;
+            border-radius: 30px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            letter-spacing: 2px;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.25);
+            cursor: pointer;
+            transition: background 0.2s, transform 0.2s;
+            text-decoration: none;
+        }
+        .btn-home:hover {
+            background: linear-gradient(90deg, #222 0%, #444 100%);
+            transform: translateY(-2px) scale(1.03);
+        }
+        .cars-img {
+            margin-top: 2.5em;
+            width: 90%;
+            max-width: 700px;
+            height: auto;
+            border-radius: 18px;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.45);
+        }
+        @media (max-width: 600px) {
+            .title-404 { font-size: 3.5rem; }
+            .subtitle { font-size: 1.1rem; }
+            .container { padding: 0 10px; }
+            .cars-img { margin-top: 1.5em; }
+        }
+    </style>
+</head>
+<body>
+    <div class="overlay"></div>
+    <div class="container">
+        <div class="title-404">404</div>
+        <div class="subtitle">PÁGINA NÃO ENCONTRADA</div>
+        <div class="desc">Desculpe, a página que você está procurando não foi encontrada.</div>
+        <a href="/" class="btn-home">VOLTAR PARA A HOME</a>
+        <br>
+      
+    </div>
+</body>
+</html>

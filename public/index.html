@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Concessionária de Carros</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            background: #23262b url('https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?auto=format&fit=crop&w=1200&q=80') center center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Segoe UI', Arial, sans-serif;
+        }
+        .overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(30, 32, 36, 0.85);
+            z-index: 1;
+        }
+        .container {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            color: #e0e0e0;
+            width: 100%;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .title {
+            font-size: 3rem;
+            font-weight: bold;
+            letter-spacing: 4px;
+            color: #cfd2d6;
+            text-shadow: 0 4px 16px #000, 0 1px 0 #fff;
+            margin-bottom: 0.5em;
+        }
+        .subtitle {
+            font-size: 1.5rem;
+            letter-spacing: 2px;
+            color: #b0b3b8;
+            margin-bottom: 1em;
+            font-weight: 400;
+        }
+        .desc {
+            font-size: 1.1rem;
+            color: #bdbdbd;
+            margin-bottom: 2em;
+        }
+        @media (max-width: 600px) {
+            .title { font-size: 2rem; }
+            .subtitle { font-size: 1rem; }
+            .container { padding: 0 10px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="overlay"></div>
+    <div class="container">
+        <div class="title">Bem-vindo à Concessionária de Carros</div>
+        <div class="subtitle">Os melhores veículos para você!</div>
+        <div class="desc">
+            Explore nosso catálogo de carros e encontre o modelo perfeito para o seu estilo.
+        </div>
+    </div>
+</body>
+</html>
